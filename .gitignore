@@ -1,0 +1,44 @@
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcarchive
+*.xcodearchive
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+
+# Swift
+.build/
+.swiftpm/
+*.xcarchive
+*.swiftmodule
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/
+Checkouts/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Environment
+.env
+.env.local
+
+# Testing
+.coverage
+*.profraw
+*.profdata
